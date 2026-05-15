@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calorie Tracker Calendar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Calorie Tracker</h1>
+
+    <div class="top-bar">
+      <button id="prevMonth">◀</button>
+      <h2 id="monthLabel"></h2>
+      <button id="nextMonth">▶</button>
+    </div>
+
+    <div id="calendar" class="calendar"></div>
+
+    <div class="panel">
+      <h2 id="selectedDateLabel">Select a day</h2>
+
+      <input type="text" id="foodInput" placeholder="Food"/>
+      <input type="number" id="calorieInput" placeholder="Calories"/>
+      <button id="addBtn">Add Entry</button>
+
+      <ul id="entryList"></ul>
+    </div>
+
+    <!-- NEW: Weight loss calculator -->
+    <div class="panel">
+      <h2>Weight Loss Calculator</h2>
+
+      <input type="number" id="deficitInput" placeholder="Daily calorie deficit (e.g. 500)"/>
+      <input type="number" id="daysInput" placeholder="Number of days (e.g. 30)"/>
+
+      <button id="calcBtn">Calculate</button>
+
+      <p id="result"></p>
+    </div>
+
+    <button id="exportBtn">Download Monthly TXT</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
